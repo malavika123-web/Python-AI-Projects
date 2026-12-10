@@ -1,7 +1,7 @@
 import pandas as pd
 from sklearn.linear_model import LinearRegression
 
-# 1. Create a small dataset using Pandas (no square brackets needed!)
+# 1. Create a small dataset using Pandas 
 data = {
     'Study_Hours': list(range(1, 9)),
     'Attendance': list(range(60, 100, 5)),
@@ -17,7 +17,7 @@ y = df['Exam_Score']
 model = LinearRegression()
 model.fit(X, y)
 
-# 4. Predict a new student's exam score!
+# 4. Predict a new student's exam score
 new_hours = 6.5
 new_attendance = 88
 predicted_score = model.predict([[new_hours, new_attendance]])
